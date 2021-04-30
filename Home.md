@@ -5,6 +5,6 @@ Keywords defined by python are not available to use as variables, Function name 
 
 # Data Types:
 General Meaning of Data type: 
-Data types are like value types which hold the data within its own memory allocation. System defined data types are lieke CHAR, NUMC, ALPHA etc..where are user defined data types are called classes. 
+Data types are like value types which hold the data within its own memory allocation. System defined data types are like CHAR, NUMC, ALPHA etc. Any user defined data types can be called as Classes. 
 
 In python everything is Data types. All classes are data types and Variables are object of these classes
