@@ -14,5 +14,11 @@ Strings are set of unicode letters enclosed within quotes. Strings are denoted b
 example : "I learn python" . If you want to deing sentences then you need to use triple quotes  
 
 # Python Lists
+List are defined using the square bracket [ ]. 
 List are flexible data types in python because
 - It is Mutable, means it is possible to change/add/delete the elements of the list,
+
+# Python Tuple
+Tuple are exactly same like List but following changes:
+1. Tuples are defined using bracket ( ).
+2. Tuples are not mutable, it means we can't change the content of the tuple.
